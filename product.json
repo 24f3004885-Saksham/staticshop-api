@@ -141,6 +141,18 @@
     "electronics": {
       "count": 1,
       "inventoryValue": 41349.72
+    },
+    "clothing": {
+      "count": 3,
+      "inventoryValue": 53381.12
+    },
+    "sports": {
+      "count": 6,
+      "inventoryValue": 185855.13
+    },
+    "home": {
+      "count": 3,
+      "inventoryValue": 34769.41
     }
   }
 }
