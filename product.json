@@ -137,6 +137,10 @@
     "books": {
       "count": 3,
       "inventoryValue": 22977.81
+    },
+    "electronics": {
+      "count": 1,
+      "inventoryValue": 41349.72
     }
   }
 }
